@@ -52,7 +52,7 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Delivery Note": "public/js/delivery_note.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_kanban_js = {"doctype" : "public/js/doctype_kanban.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
@@ -95,13 +95,13 @@ app_license = "mit"
 # Installation
 # ------------
 
-# before_install = "fulwa.install.before_install"
-# after_install = "fulwa.install.after_install"
+after_install = "fulwa.setup.after_install"
+after_migrate = "fulwa.setup.after_migrate"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "fulwa.uninstall.before_uninstall"
+before_uninstall = "fulwa.setup.before_uninstall"
 # after_uninstall = "fulwa.uninstall.after_uninstall"
 
 # Integration Setup
@@ -166,7 +166,7 @@ app_license = "mit"
 # 		"on_trash": "method"
 # 	}
 # }
-
+doc_events = {"Delivery Note": {"before_submit": "fulwa.api.validate_video_before_submit"}}
 # Scheduled Tasks
 # ---------------
 
