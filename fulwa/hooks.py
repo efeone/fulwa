@@ -1,8 +1,8 @@
 app_name = "fulwa"
 app_title = "Fulwa"
-app_publisher = "Efeone"
-app_description = "App for creating videos"
-app_email = "hridyalakshmi.m@efeone.com"
+app_publisher = "efeone"
+app_description = "Custom app for creating videos"
+app_email = "info@efeone.com"
 app_license = "mit"
 
 # Apps
